@@ -1,0 +1,7 @@
+node_modules/
+backend/.mongodb-data/
+.env
+*.pkl
+node_modules/
+.env
+*.pkl
